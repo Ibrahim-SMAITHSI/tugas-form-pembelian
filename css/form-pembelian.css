@@ -1,0 +1,114 @@
+*{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background:linear-gradient();
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+form{
+    width: 700px;
+    margin: auto;
+    padding: 20px;
+    border: 1px solid #333;
+    border-radius: 8px;
+    background-color: ligh;
+    box-shadow: 10px 10px 0px 1px #333;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+form label{
+    font-size: 1rem;
+    color: #333;
+    
+}
+
+form input{
+    width: auto;
+    padding: 10px;
+    border-radius: 12px;
+    border: 1px solid #ddd;
+}
+
+div{
+    display: flex;
+    flex-direction: row;
+    gap: 15px;
+}
+
+.name{
+    display: flex;
+    flex-direction: column;
+    width: 50%;
+}
+
+.nomor{
+    width: 100%;
+}
+
+.Verifikasi{
+    width: 80px;
+    padding: 5px;
+    border-radius: 12px;
+    border: none;
+    background-color: blue;
+    color: white;
+    font-size: 14px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.5s;
+    
+}
+
+.Verifikasi:hover{
+    background-color: darkblue;
+    padding: 7px;
+}
+
+input:focus{
+    outline: none;
+    border: 2px solid blue;
+}
+
+form select{
+    width: auto;
+    padding: 12px;
+    border-radius: 12px;
+    border: 1px solid #ddd;
+    background-color: white;
+    cursor: pointer;
+    font-size: 14px;
+    color: #333;
+    transition: 0.3s;
+    border: 2px solid blue;
+}
+
+.tanggal-pembelian{
+    cursor: pointer;
+}
+
+.button{
+    margin-top: 20px;
+    padding: 12px;
+    border-radius: 12px;
+    border: none;
+    background-color: blue;
+    color: white;
+    font-size: 15px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.5s;
+}
+
+.button:hover{
+    background-color: darkblue;
+    padding: 15px;
+}
